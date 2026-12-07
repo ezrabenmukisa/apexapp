@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>App</string>
+	<string>Apex</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>app</string>
+	<string>Apex</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -66,5 +66,13 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Apex uses the camera to take site photos and videos as evidence of progress.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Apex records sound with site walk-through videos.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Apex records where each site photo is taken so the owner can trust it came from the site.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Apex lets you attach photos of receipts and invoices.</string>
 </dict>
 </plist>
